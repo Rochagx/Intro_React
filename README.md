@@ -1,1 +1,9 @@
-Material para revisão de prova 
+# ⚛️ Componentes React
+
+Projeto desenvolvido para praticar conceitos básicos do React.
+
+## 🚀 Tecnologias
+
+- React
+- JavaScript
+- Tailwind CSS
